@@ -1,7 +1,7 @@
 # プライバシー ポリシー
-本プライバシー ポリシーは **N-Yobiko Picture-in-Picture Extension** の使用に関連して、ユーザーのプライバシーを保護するための方針と手順を説明するものです。
+本プライバシー ポリシーは **N-Yobiko PiP Extension** の使用に関連して、ユーザーのプライバシーを保護するための方針と手順を説明するものです。
 
-- 以下、N-Yobiko Picture-in-Picture Extension を「本拡張機能」と記載します。
+- 以下、N-Yobiko PiP Extension を「本拡張機能」と記載します。
 - 以下、本プライバシー ポリシーを「本ポリシー」と記載します。
 
 ## 適用範囲
